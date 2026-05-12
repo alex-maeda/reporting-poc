@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+env/
+.venv/
+logs/
+.env
+.vscode/
+app/audio/*.wav
+*.log
+*.sqlite3
+tests/
+migrations/
+venv/

@@ -1,0 +1,1958 @@
+[
+    {
+        "Phrase":"MR-Head-with-and-without-Contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"MR Head with and without Contrast"
+    },
+    {
+        "Phrase":"mr head",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"mr head"
+    },
+    {
+        "Phrase":"with-and-without-contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"with and without contrast"
+    },
+    {
+        "Phrase":"pre-contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pre-contrast"
+    },
+    {
+        "Phrase":"post-contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"post-contrast"
+    },
+    {
+        "Phrase":"gadolinium-contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"gadolinium contrast"
+    },
+    {
+        "Phrase":"t-weighted",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"t weighted"
+    },
+    {
+        "Phrase":"t-flair",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"t flair"
+    },
+    {
+        "Phrase":"flair-hyperintensity",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"flair hyperintensity"
+    },
+    {
+        "Phrase":"dwi",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"dwi"
+    },
+    {
+        "Phrase":"restricted-diffusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"restricted diffusion"
+    },
+    {
+        "Phrase":"low-adc",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"low adc"
+    },
+    {
+        "Phrase":"swi",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"swi"
+    },
+    {
+        "Phrase":"susceptibility-foci",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"susceptibility foci"
+    },
+    {
+        "Phrase":"microhemorrhages",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"microhemorrhages"
+    },
+    {
+        "Phrase":"perfusion-dsc",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"perfusion dsc"
+    },
+    {
+        "Phrase":"elevated-rcbv",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"elevated rcbv"
+    },
+    {
+        "Phrase":"mr-spectroscopy",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"mr spectroscopy"
+    },
+    {
+        "Phrase":"lactate-peak",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lactate peak"
+    },
+    {
+        "Phrase":"choline-elevation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"choline elevation"
+    },
+    {
+        "Phrase":"vasogenic-edema",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vasogenic edema"
+    },
+    {
+        "Phrase":"cytotoxic-edema",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cytotoxic edema"
+    },
+    {
+        "Phrase":"ring-enhancement",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"ring enhancement"
+    },
+    {
+        "Phrase":"heterogeneous-enhancement",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"heterogeneous enhancement"
+    },
+    {
+        "Phrase":"homogeneous-enhancement",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"homogeneous enhancement"
+    },
+    {
+        "Phrase":"nonenhancing-tumor",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"nonenhancing tumor"
+    },
+    {
+        "Phrase":"necrotic-core",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"necrotic core"
+    },
+    {
+        "Phrase":"dural-tail",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"dural tail"
+    },
+    {
+        "Phrase":"leptomeningeal-enhancement",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"leptomeningeal enhancement"
+    },
+    {
+        "Phrase":"pachymeningeal-enhancement",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pachymeningeal enhancement"
+    },
+    {
+        "Phrase":"enhancing-mass",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"enhancing mass"
+    },
+    {
+        "Phrase":"intra-axial-mass",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"intra-axial mass"
+    },
+    {
+        "Phrase":"extra-axial-mass",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"extra-axial mass"
+    },
+    {
+        "Phrase":"high-grade-glioma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"high-grade glioma"
+    },
+    {
+        "Phrase":"glioblastoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"glioblastoma"
+    },
+    {
+        "Phrase":"astrocytoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"astrocytoma"
+    },
+    {
+        "Phrase":"oligodendroglioma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"oligodendroglioma"
+    },
+    {
+        "Phrase":"meningioma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"meningioma"
+    },
+    {
+        "Phrase":"vestibular-schwannoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vestibular schwannoma"
+    },
+    {
+        "Phrase":"acoustic-neuroma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"acoustic neuroma"
+    },
+    {
+        "Phrase":"pituitary-macroadenoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pituitary macroadenoma"
+    },
+    {
+        "Phrase":"pituitary-microadenoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pituitary microadenoma"
+    },
+    {
+        "Phrase":"metastasis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"metastasis"
+    },
+    {
+        "Phrase":"brain-abscess",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"brain abscess"
+    },
+    {
+        "Phrase":"encephalitis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"encephalitis"
+    },
+    {
+        "Phrase":"demyelinating-plaque",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"demyelinating plaque"
+    },
+    {
+        "Phrase":"multiple-sclerosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"multiple sclerosis"
+    },
+    {
+        "Phrase":"acute-infarct",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"acute infarct"
+    },
+    {
+        "Phrase":"subacute-infarct",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"subacute infarct"
+    },
+    {
+        "Phrase":"chronic-infarct",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"chronic infarct"
+    },
+    {
+        "Phrase":"intracranial-hemorrhage",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"intracranial hemorrhage"
+    },
+    {
+        "Phrase":"subarachnoid-hemorrhage",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"subarachnoid hemorrhage"
+    },
+    {
+        "Phrase":"subdural-hematoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"subdural hematoma"
+    },
+    {
+        "Phrase":"epidural-hematoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"epidural hematoma"
+    },
+    {
+        "Phrase":"intraventricular-hemorrhage",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"intraventricular hemorrhage"
+    },
+    {
+        "Phrase":"midline-shift",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"midline shift"
+    },
+    {
+        "Phrase":"uncal-herniation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"uncal herniation"
+    },
+    {
+        "Phrase":"tonsillar-herniation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"tonsillar herniation"
+    },
+    {
+        "Phrase":"hydrocephalus",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"hydrocephalus"
+    },
+    {
+        "Phrase":"transependymal-edema",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"transependymal edema"
+    },
+    {
+        "Phrase":"ventriculomegaly",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"ventriculomegaly"
+    },
+    {
+        "Phrase":"cerebral-atrophy",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cerebral atrophy"
+    },
+    {
+        "Phrase":"frontal-lobe",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"frontal lobe"
+    },
+    {
+        "Phrase":"parietal-lobe",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"parietal lobe"
+    },
+    {
+        "Phrase":"temporal-lobe",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"temporal lobe"
+    },
+    {
+        "Phrase":"occipital-lobe",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"occipital lobe"
+    },
+    {
+        "Phrase":"insula",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"insula"
+    },
+    {
+        "Phrase":"basal-ganglia",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"basal ganglia"
+    },
+    {
+        "Phrase":"thalamus",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"thalamus"
+    },
+    {
+        "Phrase":"brainstem",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"brainstem"
+    },
+    {
+        "Phrase":"cerebellar-hemispheres",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cerebellar hemispheres"
+    },
+    {
+        "Phrase":"vermis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vermis"
+    },
+    {
+        "Phrase":"corpus-callosum",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"corpus callosum"
+    },
+    {
+        "Phrase":"genu",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"genu"
+    },
+    {
+        "Phrase":"splenium",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"splenium"
+    },
+    {
+        "Phrase":"cavernous-sinus",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cavernous sinus"
+    },
+    {
+        "Phrase":"optic-chiasm",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"optic chiasm"
+    },
+    {
+        "Phrase":"meckel-cave",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"meckel cave"
+    },
+    {
+        "Phrase":"internal-auditory-canal",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"internal auditory canal"
+    },
+    {
+        "Phrase":"flow-voids-preserved",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"flow voids preserved"
+    },
+    {
+        "Phrase":"loss-of-flow-void",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"loss of flow void"
+    },
+    {
+        "Phrase":"post-craniotomy-changes",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"post craniotomy changes"
+    },
+    {
+        "Phrase":"craniectomy-defect",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"craniectomy defect"
+    },
+    {
+        "Phrase":"aneurysm-clip",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"aneurysm clip"
+    },
+    {
+        "Phrase":"embolization-coils",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"embolization coils"
+    },
+    {
+        "Phrase":"vp-shunt",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vp shunt"
+    },
+    {
+        "Phrase":"evd-catheter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"evd catheter"
+    },
+    {
+        "Phrase":"sella-turcica",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"sella turcica"
+    },
+    {
+        "Phrase":"pituitary-infundibulum",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pituitary infundibulum"
+    },
+    {
+        "Phrase":"orbits-unremarkable",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"orbits unremarkable"
+    },
+    {
+        "Phrase":"paranasal-sinuses-clear",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"paranasal sinuses clear"
+    },
+    {
+        "Phrase":"CT-Spine-Cervical-without-Contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"CT Spine Cervical without Contrast"
+    },
+    {
+        "Phrase":"cervical-spine-ct",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cervical spine ct"
+    },
+    {
+        "Phrase":"without-contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"without contrast"
+    },
+    {
+        "Phrase":"skull-base-to-t",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"skull base to t"
+    },
+    {
+        "Phrase":"multiplanar-reformations",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"multiplanar reformations"
+    },
+    {
+        "Phrase":"physiologic-alignment",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"physiologic alignment"
+    },
+    {
+        "Phrase":"cervical-lordosis-straightening",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cervical lordosis straightening"
+    },
+    {
+        "Phrase":"kyphotic-alignment",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"kyphotic alignment"
+    },
+    {
+        "Phrase":"anterolisthesis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"anterolisthesis"
+    },
+    {
+        "Phrase":"retrolisthesis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"retrolisthesis"
+    },
+    {
+        "Phrase":"facet-subluxation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"facet subluxation"
+    },
+    {
+        "Phrase":"perched-facets",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"perched facets"
+    },
+    {
+        "Phrase":"locked-facets",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"locked facets"
+    },
+    {
+        "Phrase":"atlantoaxial-alignment",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"atlantoaxial alignment"
+    },
+    {
+        "Phrase":"atlanto-occipital-dissociation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"atlanto-occipital dissociation"
+    },
+    {
+        "Phrase":"c-lateral-masses",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"c lateral masses"
+    },
+    {
+        "Phrase":"c-overhang",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"c overhang"
+    },
+    {
+        "Phrase":"jefferson-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"jefferson fracture"
+    },
+    {
+        "Phrase":"occipital-condyle-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"occipital condyle fracture"
+    },
+    {
+        "Phrase":"dens-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"dens fracture"
+    },
+    {
+        "Phrase":"type-ii-odontoid",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"type ii odontoid"
+    },
+    {
+        "Phrase":"type-iii-odontoid",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"type iii odontoid"
+    },
+    {
+        "Phrase":"odontoid-base",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"odontoid base"
+    },
+    {
+        "Phrase":"hangman-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"hangman fracture"
+    },
+    {
+        "Phrase":"c-pars-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"c pars fracture"
+    },
+    {
+        "Phrase":"c-pedicle-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"c pedicle fracture"
+    },
+    {
+        "Phrase":"teardrop-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"teardrop fracture"
+    },
+    {
+        "Phrase":"burst-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"burst fracture"
+    },
+    {
+        "Phrase":"compression-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"compression fracture"
+    },
+    {
+        "Phrase":"wedge-compression",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"wedge compression"
+    },
+    {
+        "Phrase":"posterior-element-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"posterior element fracture"
+    },
+    {
+        "Phrase":"lamina-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lamina fracture"
+    },
+    {
+        "Phrase":"spinous-process-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"spinous process fracture"
+    },
+    {
+        "Phrase":"clay-shoveler-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"clay shoveler fracture"
+    },
+    {
+        "Phrase":"pedicle-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pedicle fracture"
+    },
+    {
+        "Phrase":"endplate-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"endplate fracture"
+    },
+    {
+        "Phrase":"vertebral-body-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vertebral body fracture"
+    },
+    {
+        "Phrase":"fracture-displacement",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"fracture displacement"
+    },
+    {
+        "Phrase":"fracture-angulation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"fracture angulation"
+    },
+    {
+        "Phrase":"canal-compromise",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"canal compromise"
+    },
+    {
+        "Phrase":"prevertebral-soft-tissue-thickening",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"prevertebral soft tissue thickening"
+    },
+    {
+        "Phrase":"prevertebral-hematoma",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"prevertebral hematoma"
+    },
+    {
+        "Phrase":"atlantodental-interval",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"atlantodental interval"
+    },
+    {
+        "Phrase":"adi-widened",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"adi widened"
+    },
+    {
+        "Phrase":"transverse-ligament-injury",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"transverse ligament injury"
+    },
+    {
+        "Phrase":"facet-arthropathy",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"facet arthropathy"
+    },
+    {
+        "Phrase":"uncovertebral-hypertrophy",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"uncovertebral hypertrophy"
+    },
+    {
+        "Phrase":"foraminal-stenosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"foraminal stenosis"
+    },
+    {
+        "Phrase":"canal-stenosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"canal stenosis"
+    },
+    {
+        "Phrase":"posterior-longitudinal-ligament-ossification",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"posterior longitudinal ligament ossification"
+    },
+    {
+        "Phrase":"opll",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"opll"
+    },
+    {
+        "Phrase":"diffuse-idiopathic-skeletal-hyperostosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"diffuse idiopathic skeletal hyperostosis"
+    },
+    {
+        "Phrase":"dish",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"dish"
+    },
+    {
+        "Phrase":"ankylosing-spondylitis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"ankylosing spondylitis"
+    },
+    {
+        "Phrase":"degenerative-spondylosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"degenerative spondylosis"
+    },
+    {
+        "Phrase":"osteophytes",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"osteophytes"
+    },
+    {
+        "Phrase":"disc-osteophyte-complex",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"disc osteophyte complex"
+    },
+    {
+        "Phrase":"disc-space-narrowing",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"disc space narrowing"
+    },
+    {
+        "Phrase":"vacuum-disc",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vacuum disc"
+    },
+    {
+        "Phrase":"posterior-osteophyte",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"posterior osteophyte"
+    },
+    {
+        "Phrase":"interspinous-ligament",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"interspinous ligament"
+    },
+    {
+        "Phrase":"supraspinous-ligament",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"supraspinous ligament"
+    },
+    {
+        "Phrase":"ligamentum-flavum-thickening",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"ligamentum flavum thickening"
+    },
+    {
+        "Phrase":"spinal-cord-not-evaluated",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"spinal cord not evaluated"
+    },
+    {
+        "Phrase":"vertebral-artery-canal",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vertebral artery canal"
+    },
+    {
+        "Phrase":"vertebral-artery-injury",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"vertebral artery injury"
+    },
+    {
+        "Phrase":"craniocervical-junction",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"craniocervical junction"
+    },
+    {
+        "Phrase":"atlantoaxial-joint",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"atlantoaxial joint"
+    },
+    {
+        "Phrase":"odontoid-screw",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"odontoid screw"
+    },
+    {
+        "Phrase":"anterior-cervical-fusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"anterior cervical fusion"
+    },
+    {
+        "Phrase":"interbody-spacer",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"interbody spacer"
+    },
+    {
+        "Phrase":"posterior-instrumentation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"posterior instrumentation"
+    },
+    {
+        "Phrase":"plate-and-screws",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"plate and screws"
+    },
+    {
+        "Phrase":"hardware-intact",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"hardware intact"
+    },
+    {
+        "Phrase":"hardware-loosening",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"hardware loosening"
+    },
+    {
+        "Phrase":"pseudoarthrosis-suspected",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pseudoarthrosis suspected"
+    },
+    {
+        "Phrase":"no-high-grade-stenosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no high grade stenosis"
+    },
+    {
+        "Phrase":"no-perched-facets",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no perched facets"
+    },
+    {
+        "Phrase":"no-subluxation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no subluxation"
+    },
+    {
+        "Phrase":"lung-apices-clear",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lung apices clear"
+    },
+    {
+        "Phrase":"thyroid-nodules",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"thyroid nodules"
+    },
+    {
+        "Phrase":"carotid-calcifications",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"carotid calcifications"
+    },
+    {
+        "Phrase":"motion-artifact",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"motion artifact"
+    },
+    {
+        "Phrase":"XR-Chest-PA-and-Lateral",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"XR Chest - PA and Lateral"
+    },
+    {
+        "Phrase":"two-view-chest",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"two view chest"
+    },
+    {
+        "Phrase":"pa-and-lateral",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pa and lateral"
+    },
+    {
+        "Phrase":"upright-radiographs",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"upright radiographs"
+    },
+    {
+        "Phrase":"cardiomediastinal-contours-normal",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cardiomediastinal contours normal"
+    },
+    {
+        "Phrase":"cardiomegaly",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cardiomegaly"
+    },
+    {
+        "Phrase":"aortic-atherosclerosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"aortic atherosclerosis"
+    },
+    {
+        "Phrase":"hyperinflation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"hyperinflation"
+    },
+    {
+        "Phrase":"copd-changes",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"copd changes"
+    },
+    {
+        "Phrase":"interstitial-markings",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"interstitial markings"
+    },
+    {
+        "Phrase":"kerley-b-lines",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"kerley b lines"
+    },
+    {
+        "Phrase":"pulmonary-edema",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pulmonary edema"
+    },
+    {
+        "Phrase":"airspace-consolidation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"airspace consolidation"
+    },
+    {
+        "Phrase":"right-middle-lobe-consolidation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"right middle lobe consolidation"
+    },
+    {
+        "Phrase":"lingular-consolidation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lingular consolidation"
+    },
+    {
+        "Phrase":"retrocardiac-opacity",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"retrocardiac opacity"
+    },
+    {
+        "Phrase":"lower-lobe-pneumonia",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lower lobe pneumonia"
+    },
+    {
+        "Phrase":"air-bronchograms",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"air bronchograms"
+    },
+    {
+        "Phrase":"silhouette-sign",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"silhouette sign"
+    },
+    {
+        "Phrase":"atelectasis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"atelectasis"
+    },
+    {
+        "Phrase":"subsegmental-atelectasis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"subsegmental atelectasis"
+    },
+    {
+        "Phrase":"linear-atelectasis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"linear atelectasis"
+    },
+    {
+        "Phrase":"pleural-effusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pleural effusion"
+    },
+    {
+        "Phrase":"small-pleural-effusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"small pleural effusion"
+    },
+    {
+        "Phrase":"layering-effusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"layering effusion"
+    },
+    {
+        "Phrase":"costophrenic-angle-blunting",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"costophrenic angle blunting"
+    },
+    {
+        "Phrase":"pleural-thickening",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pleural thickening"
+    },
+    {
+        "Phrase":"pneumothorax",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pneumothorax"
+    },
+    {
+        "Phrase":"apical-pneumothorax",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"apical pneumothorax"
+    },
+    {
+        "Phrase":"no-pneumothorax",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no pneumothorax"
+    },
+    {
+        "Phrase":"cavitary-lesion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cavitary lesion"
+    },
+    {
+        "Phrase":"miliary-nodules",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"miliary nodules"
+    },
+    {
+        "Phrase":"bronchiectasis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"bronchiectasis"
+    },
+    {
+        "Phrase":"calcified-granulomas",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"calcified granulomas"
+    },
+    {
+        "Phrase":"hilar-enlargement",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"hilar enlargement"
+    },
+    {
+        "Phrase":"adenopathy-suspected",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"adenopathy suspected"
+    },
+    {
+        "Phrase":"widened-mediastinum",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"widened mediastinum"
+    },
+    {
+        "Phrase":"diaphragm-elevation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"diaphragm elevation"
+    },
+    {
+        "Phrase":"eventration",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"eventration"
+    },
+    {
+        "Phrase":"hiatal-hernia",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"hiatal hernia"
+    },
+    {
+        "Phrase":"cardiac-silhouette-normal",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cardiac silhouette normal"
+    },
+    {
+        "Phrase":"right-heart-border-silhouette",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"right heart border silhouette"
+    },
+    {
+        "Phrase":"lateral-view-correlate",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lateral view correlate"
+    },
+    {
+        "Phrase":"posterior-layering-effusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"posterior layering effusion"
+    },
+    {
+        "Phrase":"endotracheal-tube",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"endotracheal tube"
+    },
+    {
+        "Phrase":"et-tube-above-carina",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"et tube above carina"
+    },
+    {
+        "Phrase":"enteric-tube-below-diaphragm",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"enteric tube below diaphragm"
+    },
+    {
+        "Phrase":"og-tube-below-diaphragm",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"og tube below diaphragm"
+    },
+    {
+        "Phrase":"central-venous-catheter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"central venous catheter"
+    },
+    {
+        "Phrase":"right-ij-catheter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"right ij catheter"
+    },
+    {
+        "Phrase":"pacer-leads",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pacer leads"
+    },
+    {
+        "Phrase":"implantable-defibrillator",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"implantable defibrillator"
+    },
+    {
+        "Phrase":"sternotomy-wires",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"sternotomy wires"
+    },
+    {
+        "Phrase":"prosthetic-valve",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"prosthetic valve"
+    },
+    {
+        "Phrase":"aortic-stent-graft",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"aortic stent graft"
+    },
+    {
+        "Phrase":"chest-port-catheter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"chest port catheter"
+    },
+    {
+        "Phrase":"tracheostomy-tube",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"tracheostomy tube"
+    },
+    {
+        "Phrase":"ecmo-cannula",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"ecmo cannula"
+    },
+    {
+        "Phrase":"esophageal-temperature-probe",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"esophageal temperature probe"
+    },
+    {
+        "Phrase":"drain-catheter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"drain catheter"
+    },
+    {
+        "Phrase":"postsurgical-changes",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"postsurgical changes"
+    },
+    {
+        "Phrase":"osseous-structures-intact",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"osseous structures intact"
+    },
+    {
+        "Phrase":"no-acute-osseous-abnormality",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no acute osseous abnormality"
+    },
+    {
+        "Phrase":"rib-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"rib fracture"
+    },
+    {
+        "Phrase":"clavicle-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"clavicle fracture"
+    },
+    {
+        "Phrase":"scapular-fracture",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"scapular fracture"
+    },
+    {
+        "Phrase":"scoliosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"scoliosis"
+    },
+    {
+        "Phrase":"kyphosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"kyphosis"
+    },
+    {
+        "Phrase":"rotation-noted",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"rotation noted"
+    },
+    {
+        "Phrase":"suboptimal-inspiration",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"suboptimal inspiration"
+    },
+    {
+        "Phrase":"penetration-adequate",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"penetration adequate"
+    },
+    {
+        "Phrase":"inspiration-adequate",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"inspiration adequate"
+    },
+    {
+        "Phrase":"no-focal-consolidation",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no focal consolidation"
+    },
+    {
+        "Phrase":"lungs-clear",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lungs clear"
+    },
+    {
+        "Phrase":"no-pleural-effusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no pleural effusion"
+    },
+    {
+        "Phrase":"no-acute-cardiopulmonary-process",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no acute cardiopulmonary process"
+    },
+    {
+        "Phrase":"recommend-radiographic-follow-up",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"recommend radiographic follow up"
+    },
+    {
+        "Phrase":"follow-up-in-six-weeks",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"follow up in six weeks"
+    },
+    {
+        "Phrase":"t-flair-hyperintensity",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"T-FLAIR hyperintensity"
+    },
+    {
+        "Phrase":"dwi-restricted-diffusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"DWI restricted diffusion"
+    },
+    {
+        "Phrase":"swi-susceptibility-foci",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"SWI susceptibility foci"
+    },
+    {
+        "Phrase":"perfusion-elevated-rcbv",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"perfusion elevated rCBV"
+    },
+    {
+        "Phrase":"mr-spectroscopy-lactate-peak",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"MR spectroscopy lactate peak"
+    },
+    {
+        "Phrase":"hounsfield-units",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"Hounsfield units"
+    },
+    {
+        "Phrase":"millimeter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"millimeter"
+    },
+    {
+        "Phrase":"millimeters",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"millimeters"
+    },
+    {
+        "Phrase":"centimeter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"centimeter"
+    },
+    {
+        "Phrase":"centimeters",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"centimeters"
+    },
+    {
+        "Phrase":"noncontrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"noncontrast"
+    },
+    {
+        "Phrase":"non-contrast",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"non-contrast"
+    },
+    {
+        "Phrase":"follow-up",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"follow-up"
+    },
+    {
+        "Phrase":"post-operative",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"post-operative"
+    },
+    {
+        "Phrase":"birads",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"BI-RADS"
+    },
+    {
+        "Phrase":"li-rads",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"LI-RADS"
+    },
+    {
+        "Phrase":"pi-rads",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"PI-RADS"
+    },
+    {
+        "Phrase":"ti-rads",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"TI-RADS"
+    },
+    {
+        "Phrase":"rv-lv-ratio",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"RV\/LV ratio"
+    },
+    {
+        "Phrase":"intravenous",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"intravenous"
+    },
+    {
+        "Phrase":"extra-axial",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"extra-axial"
+    },
+    {
+        "Phrase":"leptomeningeal",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"leptomeningeal"
+    },
+    {
+        "Phrase":"pachymeningeal",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pachymeningeal"
+    },
+    {
+        "Phrase":"perifissural",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"perifissural"
+    },
+    {
+        "Phrase":"lung-rads",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"Lung-RADS"
+    },
+    {
+        "Phrase":"callosal",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"callosal"
+    },
+    {
+        "Phrase":"lentiform",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"lentiform"
+    },
+    {
+        "Phrase":"susceptibility",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"susceptibility"
+    },
+    {
+        "Phrase":"schatzker",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"Schatzker"
+    },
+    {
+        "Phrase":"segond",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"Segond"
+    },
+    {
+        "Phrase":"apparent-diffusion-coefficient",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"apparent diffusion coefficient"
+    },
+    {
+        "Phrase":"post-gadolinium",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"post-gadolinium"
+    },
+    {
+        "Phrase":"ventriculoperitoneal-shunt",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"ventriculoperitoneal shunt"
+    },
+    {
+        "Phrase":"external-ventricular-drain",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"external ventricular drain"
+    },
+    {
+        "Phrase":"corpus-callosum-genu",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"corpus callosum genu"
+    },
+    {
+        "Phrase":"corpus-callosum-splenium",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"corpus callosum splenium"
+    },
+    {
+        "Phrase":"cervical-spine",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cervical spine"
+    },
+    {
+        "Phrase":"type-two-odontoid",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"type II odontoid"
+    },
+    {
+        "Phrase":"type-three-odontoid",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"type III odontoid"
+    },
+    {
+        "Phrase":"atlantodental-interval",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"atlantodental interval"
+    },
+    {
+        "Phrase":"posterior-longitudinal-ligament",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"posterior longitudinal ligament"
+    },
+    {
+        "Phrase":"diffuse-idiopathic-skeletal-hyperostosis",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"diffuse idiopathic skeletal hyperostosis"
+    },
+    {
+        "Phrase":"pa-and-lateral-view",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"PA and lateral view"
+    },
+    {
+        "Phrase":"costophrenic-angle",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"costophrenic angle"
+    },
+    {
+        "Phrase":"endotracheal-tube",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"endotracheal tube"
+    },
+    {
+        "Phrase":"orogastric-tube",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"orogastric tube"
+    },
+    {
+        "Phrase":"nasogastric-tube",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"nasogastric tube"
+    },
+    {
+        "Phrase":"internal-jugular-catheter",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"internal jugular catheter"
+    },
+    {
+        "Phrase":"no-acute-process",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"no acute process"
+    },
+    {
+        "Phrase":"pleural-effusion",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"pleural effusion"
+    },
+    {
+        "Phrase":"cardiopulmonary-process",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cardiopulmonary process"
+    },
+    {
+        "Phrase":"radiographic-follow-up",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"radiographic follow-up"
+    },
+        {
+        "Phrase":"Next field",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"next_field"
+    },
+        {
+        "Phrase":"next field",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"next_field"
+    },
+    {
+        "Phrase":"Import guidelines",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"import_guidelines"
+    },
+    {
+        "Phrase":"import guidelines",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"import_guidelines"
+    },
+    {
+        "Phrase":"Insert guidelines",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"insert_guidelines"
+    },
+    {
+        "Phrase":"insert guidelines",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"insert_guidelines"
+    },
+        {
+        "Phrase":"Click generate impression",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"Click_generate_impression"
+    },
+        {
+        "Phrase":"Click Generate impression",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"generate_impression"
+    },
+            {
+        "Phrase":"Click generate Impression",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"generate_impression"
+    },
+                {
+        "Phrase":"Generate Impression",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"generate_impression"
+    },
+                {
+        "Phrase":"generate Impression",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"generate_impression"
+    },
+                    {
+        "Phrase":"Centimetres",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"cm"
+    },
+                        {
+        "Phrase":"millimetres",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"mm"
+    },
+                            {
+        "Phrase":"millimetres.",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"mm"
+    },{
+           "Phrase":"Millimetres. ",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"mm"
+    },
+                           {
+        "Phrase":"Millimetres.",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"mm"
+    },
+      {
+        "Phrase":"Millimetres",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"mm"
+    },
+                        {
+        "Phrase":"One",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"1"
+    },
+                        {
+        "Phrase":"Two",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"2"
+    },
+                        {
+        "Phrase":"Three",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"3"
+    },
+                        {
+        "Phrase":"4",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"4"
+    },
+                        {
+        "Phrase":"Five",
+        "SoundsLike":null,
+        "IPA":null,
+        "DisplayAs":"5"
+    }
+
+]
